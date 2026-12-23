@@ -22,6 +22,14 @@
 >
 > [访问商业版官网](https://www.deepglint.com/deepbot/) · [观看商业版演示视频（MP4）](https://www.deepglint.com/_next/static/media/deepbot-preview.42yec972p0f6j.mp4)
 
+## 商业版最新版本 · v1.6.24
+
+以下官网链接始终指向最新安装包。
+
+[Windows (.exe)](https://glint-mvt.com/deepbot/downloads/Deepbot-Setup-release.exe) · [macOS Apple Silicon (.dmg)](https://glint-mvt.com/deepbot/downloads/Deepbot-release-mac-arm64.dmg) · [macOS Intel (.dmg)](https://glint-mvt.com/deepbot/downloads/Deepbot-release-mac-x64.dmg)
+
+[![点击观看 DeepBot 商业版完整演示](docs/deepbot-commercial.gif)](https://www.deepglint.com/_next/static/media/deepbot-preview.42yec972p0f6j.mp4)
+
 ---
 
 ## 📖 简介

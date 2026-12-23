@@ -22,6 +22,14 @@
 >
 > [Visit the commercial edition website](https://www.deepglint.com/deepbot/) · [Watch the product demo (MP4)](https://www.deepglint.com/_next/static/media/deepbot-preview.42yec972p0f6j.mp4)
 
+## Latest commercial release · v1.6.24
+
+These official links always point to the latest installers.
+
+[Windows (.exe)](https://glint-mvt.com/deepbot/downloads/Deepbot-Setup-release.exe) · [macOS Apple Silicon (.dmg)](https://glint-mvt.com/deepbot/downloads/Deepbot-release-mac-arm64.dmg) · [macOS Intel (.dmg)](https://glint-mvt.com/deepbot/downloads/Deepbot-release-mac-x64.dmg)
+
+[![Watch the full DeepBot demo](docs/deepbot-commercial.gif)](https://www.deepglint.com/_next/static/media/deepbot-preview.42yec972p0f6j.mp4)
+
 ---
 
 ## 📖 Introduction
