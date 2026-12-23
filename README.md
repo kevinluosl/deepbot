@@ -15,6 +15,13 @@
 
 </div>
 
+> [!IMPORTANT]
+> **DeepBot open-source maintenance has ended**
+>
+> Starting with **v0.7.3**, we no longer maintain the open-source edition of DeepBot. Development continues in the commercial edition. The documentation below applies to the open-source edition.
+>
+> [Visit the commercial edition website](https://www.deepglint.com/deepbot/) · [Watch the product demo (MP4)](https://www.deepglint.com/_next/static/media/deepbot-preview.42yec972p0f6j.mp4)
+
 ---
 
 ## 📖 Introduction

@@ -15,6 +15,13 @@
 
 </div>
 
+> [!IMPORTANT]
+> **DeepBot 开源版停止维护公告**
+>
+> 自 **v0.7.3** 起，DeepBot 开源版停止维护，后续开发转向商业版。下方文档仅适用于开源版。
+>
+> [访问商业版官网](https://www.deepglint.com/deepbot/) · [观看商业版演示视频（MP4）](https://www.deepglint.com/_next/static/media/deepbot-preview.42yec972p0f6j.mp4)
+
 ---
 
 ## 📖 简介
