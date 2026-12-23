@@ -28,6 +28,12 @@ These official links always point to the latest installers.
 
 [Windows (.exe)](https://glint-mvt.com/deepbot/downloads/Deepbot-Setup-release.exe) · [macOS Apple Silicon (.dmg)](https://glint-mvt.com/deepbot/downloads/Deepbot-release-mac-arm64.dmg) · [macOS Intel (.dmg)](https://glint-mvt.com/deepbot/downloads/Deepbot-release-mac-x64.dmg)
 
+### [What's new in v1.6.24](https://www.deepglint.com/deepbot/) · December 19, 2026
+
+- **Agent groups:** Manage agents like a group chat. Assign each agent a role and define how the team divides complex tasks.
+- **Mobile mini program:** Connect to DeepBot on your computer from your phone.
+- **Improvements and fixes:** Improved the knowledge base, MCP, and voice conversations, and fixed several bugs.
+
 [![Watch the full DeepBot demo](docs/deepbot-commercial.gif)](https://www.deepglint.com/_next/static/media/deepbot-preview.42yec972p0f6j.mp4)
 
 ---

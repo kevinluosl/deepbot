@@ -28,6 +28,12 @@
 
 [Windows (.exe)](https://glint-mvt.com/deepbot/downloads/Deepbot-Setup-release.exe) · [macOS Apple Silicon (.dmg)](https://glint-mvt.com/deepbot/downloads/Deepbot-release-mac-arm64.dmg) · [macOS Intel (.dmg)](https://glint-mvt.com/deepbot/downloads/Deepbot-release-mac-x64.dmg)
 
+### [v1.6.24 更新说明](https://www.deepglint.com/deepbot/) · 2026 年 12 月 19 日
+
+- **智能体群组支持**：像管理微信群一样管理智能体团队，为每个智能体设定职责和分工规则，协作完成复杂任务。
+- **手机端小程序**：随时通过小程序连接电脑端 DeepBot。
+- **体验优化**：优化知识库、MCP 和语音会话，修复若干问题。
+
 [![点击观看 DeepBot 商业版完整演示](docs/deepbot-commercial.gif)](https://www.deepglint.com/_next/static/media/deepbot-preview.42yec972p0f6j.mp4)
 
 ---
